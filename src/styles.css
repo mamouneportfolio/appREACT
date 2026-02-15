@@ -1,0 +1,78 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: url('./assets/fond.jpg') no-repeat center center fixed;
+  color: #fff;
+}
+
+
+.App {
+  text-align: center;
+  padding: 3rem;
+  background-color: rgba(0, 0, 0, 0.4); 
+  border-radius: 20px;
+  width: 90%;
+  max-width: 600px;
+  margin: 2rem auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+
+.cheese-button {
+  font-size: 2rem;
+  padding: 1.2rem 2.5rem;
+  margin: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #ffd966, #ffb800);
+  color: #000;
+  font-weight: bold;
+  box-shadow: 0 5px #c69000;
+  transition: all 0.2s ease;
+}
+
+.cheese-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px #c69000;
+}
+
+
+.stats, .upgrades {
+  margin-top: 2rem;
+  background-color: rgba(0,0,0,0.5);
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+
+.upgrades button {
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #a0ff88, #70d400);
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.upgrades button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px #4c8c00;
+}
+
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px #000;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px #000;
+}
